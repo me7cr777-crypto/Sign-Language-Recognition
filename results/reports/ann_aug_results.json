@@ -1,0 +1,148 @@
+{
+  "run_name": "ann_aug",
+  "args": {
+    "data_dir": "dataset",
+    "run_name": "ann_aug",
+    "size": 64,
+    "batch_size": 128,
+    "epochs": 60,
+    "lr": 0.001,
+    "units": "1024,512,256",
+    "dropout": 0.4,
+    "l2": 1e-05,
+    "patience": 10,
+    "augment": true,
+    "cache": "memory",
+    "cache_dir": "/home/mahmoud/.cache/asl_tfdata",
+    "no_mixed_precision": false,
+    "allow_cpu": false
+  },
+  "input": {
+    "size": [
+      64,
+      64
+    ],
+    "channels": 3,
+    "scaling": "pixel / 255.0 -> [0, 1]",
+    "resize": "tf.image.resize bilinear, antialias=True, from the 200x200 RGB JPEG"
+  },
+  "params": 13252893,
+  "epochs_run": 60,
+  "best_epoch": 60,
+  "train_seconds": 1271.9,
+  "val": {
+    "accuracy": 0.8066666722297668,
+    "loss": 0.7302563190460205
+  },
+  "test": {
+    "accuracy": 0.7878926992416382,
+    "loss": 0.7847282886505127
+  },
+  "test_macro_f1": 0.7905,
+  "per_class_f1": {
+    "A": 0.738,
+    "B": 0.7304,
+    "C": 0.9888,
+    "D": 0.9718,
+    "E": 0.791,
+    "F": 0.9552,
+    "G": 0.7512,
+    "H": 0.8716,
+    "I": 0.8755,
+    "J": 0.8591,
+    "K": 0.9053,
+    "L": 0.9151,
+    "M": 0.6675,
+    "N": 0.861,
+    "O": 0.8032,
+    "P": 0.9105,
+    "Q": 0.8672,
+    "R": 0.5229,
+    "S": 0.5855,
+    "T": 0.742,
+    "U": 0.4427,
+    "V": 0.4897,
+    "W": 0.632,
+    "X": 0.6565,
+    "Y": 0.8325,
+    "Z": 0.8112,
+    "del": 0.9,
+    "nothing": 1.0,
+    "space": 0.8462
+  },
+  "worst_5_classes_f1": [
+    [
+      "U",
+      0.4427
+    ],
+    [
+      "V",
+      0.4897
+    ],
+    [
+      "R",
+      0.5229
+    ],
+    [
+      "S",
+      0.5855
+    ],
+    [
+      "W",
+      0.632
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": "X",
+      "pred": "S",
+      "count": 131
+    },
+    {
+      "true": "R",
+      "pred": "V",
+      "count": 119
+    },
+    {
+      "true": "U",
+      "pred": "V",
+      "count": 117
+    },
+    {
+      "true": "V",
+      "pred": "R",
+      "count": 111
+    },
+    {
+      "true": "Z",
+      "pred": "T",
+      "count": 89
+    },
+    {
+      "true": "U",
+      "pred": "R",
+      "count": 84
+    },
+    {
+      "true": "B",
+      "pred": "W",
+      "count": 73
+    },
+    {
+      "true": "W",
+      "pred": "V",
+      "count": 68
+    },
+    {
+      "true": "Y",
+      "pred": "T",
+      "count": 63
+    },
+    {
+      "true": "S",
+      "pred": "X",
+      "count": 59
+    }
+  ],
+  "mixed_precision": "mixed_float16"
+}

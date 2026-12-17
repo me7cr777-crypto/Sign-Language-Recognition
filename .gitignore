@@ -1,0 +1,22 @@
+# Dataset (too large for GitHub)
+dataset/
+
+# Trained model weights (use Releases or Drive if needed)
+results/models/
+
+# Cached large files
+results/splits/image_index.csv
+
+# Python / env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

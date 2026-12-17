@@ -1,0 +1,53 @@
+{
+  "n_groups": 598,
+  "n_images_involved": 3398,
+  "verdict_counts": {
+    "borderline": 425,
+    "different images (coarse-hash false match)": 125,
+    "visually similar (check label noise)": 48
+  },
+  "mad_median": 8.09,
+  "groups_containing_nothing": 0,
+  "top_class_pairs": [
+    [
+      "R-U",
+      75
+    ],
+    [
+      "V-W",
+      48
+    ],
+    [
+      "U-V",
+      44
+    ],
+    [
+      "R-V",
+      32
+    ],
+    [
+      "U-W",
+      27
+    ],
+    [
+      "N-O",
+      26
+    ],
+    [
+      "K-V",
+      25
+    ],
+    [
+      "S-V",
+      22
+    ],
+    [
+      "S-W",
+      21
+    ],
+    [
+      "S-U",
+      20
+    ]
+  ]
+}

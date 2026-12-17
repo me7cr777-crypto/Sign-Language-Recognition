@@ -1,0 +1,78 @@
+{
+  "seed": 42,
+  "num_classes": 29,
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "del",
+    "nothing",
+    "space"
+  ],
+  "split": {
+    "method": "block-based stratified",
+    "block_size": 50,
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    }
+  },
+  "original_image": {
+    "size": [
+      200,
+      200
+    ],
+    "channels": 3,
+    "format": "JPEG RGB"
+  },
+  "loading": "tf.data pipeline reading files from disk in batches (whole dataset is ~10 GB as uint8, so it is NOT loaded into RAM)",
+  "augmentation": "training split only (defined in Stages 4-5); never on val/test",
+  "models": {
+    "ann": {
+      "input_size_proposed": [
+        64,
+        64
+      ],
+      "scaling": "pixel / 255.0 -> [0, 1]"
+    },
+    "cnn": {
+      "input_size_proposed": [
+        128,
+        128
+      ],
+      "scaling": "pixel / 255.0 -> [0, 1]"
+    },
+    "efficientnetb0": {
+      "input_size_proposed": [
+        160,
+        160
+      ],
+      "scaling": "NONE outside the model: feed raw float pixels in [0, 255]. Keras EfficientNetB0 already contains its own rescaling/normalization layers, so dividing by 255 would normalize twice."
+    }
+  },
+  "webcam_rule": "same resize + same scaling as the chosen model, RGB channel order (OpenCV gives BGR, so convert BGR -> RGB first)"
+}

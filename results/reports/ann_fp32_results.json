@@ -1,0 +1,148 @@
+{
+  "run_name": "ann_fp32",
+  "args": {
+    "data_dir": "dataset",
+    "run_name": "ann_fp32",
+    "size": 64,
+    "batch_size": 128,
+    "epochs": 60,
+    "lr": 0.001,
+    "units": "1024,512,256",
+    "dropout": 0.4,
+    "l2": 1e-05,
+    "patience": 10,
+    "augment": false,
+    "cache": "memory",
+    "cache_dir": "/home/mahmoud/.cache/asl_tfdata",
+    "no_mixed_precision": true,
+    "allow_cpu": false
+  },
+  "input": {
+    "size": [
+      64,
+      64
+    ],
+    "channels": 3,
+    "scaling": "pixel / 255.0 -> [0, 1]",
+    "resize": "tf.image.resize bilinear, antialias=True, from the 200x200 RGB JPEG"
+  },
+  "params": 13252893,
+  "epochs_run": 60,
+  "best_epoch": 52,
+  "train_seconds": 587.6,
+  "val": {
+    "accuracy": 0.8304980993270874,
+    "loss": 0.9057549238204956
+  },
+  "test": {
+    "accuracy": 0.8391571044921875,
+    "loss": 0.7793187499046326
+  },
+  "test_macro_f1": 0.8397,
+  "per_class_f1": {
+    "A": 0.7267,
+    "B": 0.7714,
+    "C": 0.9523,
+    "D": 0.9341,
+    "E": 0.768,
+    "F": 0.9066,
+    "G": 0.6243,
+    "H": 0.8102,
+    "I": 0.9063,
+    "J": 0.8475,
+    "K": 0.941,
+    "L": 0.8949,
+    "M": 0.7654,
+    "N": 0.8868,
+    "O": 0.8578,
+    "P": 0.8661,
+    "Q": 0.9422,
+    "R": 0.768,
+    "S": 0.7911,
+    "T": 0.8743,
+    "U": 0.7494,
+    "V": 0.6505,
+    "W": 0.8115,
+    "X": 0.8537,
+    "Y": 0.8333,
+    "Z": 0.8343,
+    "del": 0.894,
+    "nothing": 1.0,
+    "space": 0.8909
+  },
+  "worst_5_classes_f1": [
+    [
+      "G",
+      0.6243
+    ],
+    [
+      "V",
+      0.6505
+    ],
+    [
+      "A",
+      0.7267
+    ],
+    [
+      "U",
+      0.7494
+    ],
+    [
+      "M",
+      0.7654
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": "W",
+      "pred": "V",
+      "count": 94
+    },
+    {
+      "true": "G",
+      "pred": "J",
+      "count": 78
+    },
+    {
+      "true": "B",
+      "pred": "E",
+      "count": 78
+    },
+    {
+      "true": "H",
+      "pred": "G",
+      "count": 76
+    },
+    {
+      "true": "G",
+      "pred": "H",
+      "count": 64
+    },
+    {
+      "true": "Z",
+      "pred": "X",
+      "count": 62
+    },
+    {
+      "true": "V",
+      "pred": "R",
+      "count": 61
+    },
+    {
+      "true": "V",
+      "pred": "U",
+      "count": 56
+    },
+    {
+      "true": "M",
+      "pred": "N",
+      "count": 50
+    },
+    {
+      "true": "U",
+      "pred": "V",
+      "count": 46
+    }
+  ],
+  "mixed_precision": "float32"
+}

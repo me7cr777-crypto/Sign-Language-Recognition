@@ -1,0 +1,328 @@
+{
+  "block_split": {
+    "totals": {
+      "train": 60900,
+      "val": 13050,
+      "test": 13050
+    },
+    "per_class": {
+      "A": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "B": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "C": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "D": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "E": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "F": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "G": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "H": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "I": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "J": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "K": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "L": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "M": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "N": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "O": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "P": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "Q": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "R": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "S": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "T": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "U": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "V": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "W": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "X": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "Y": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "Z": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "del": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "nothing": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "space": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      }
+    }
+  },
+  "random_split": {
+    "totals": {
+      "train": 60900,
+      "val": 13050,
+      "test": 13050
+    },
+    "per_class": {
+      "A": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "B": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "C": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "D": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "E": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "F": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "G": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "H": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "I": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "J": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "K": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "L": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "M": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "N": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "O": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "P": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "Q": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "R": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "S": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "T": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "U": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "V": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "W": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "X": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "Y": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "Z": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "del": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "nothing": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      },
+      "space": {
+        "train": 2100,
+        "val": 450,
+        "test": 450
+      }
+    }
+  },
+  "leakage": {
+    "block_split": {
+      "split_name": "block split",
+      "n_test_images": 13050,
+      "pct_identical_fingerprint_in_train": 9.32,
+      "pct_distance_le_2": 37.23,
+      "pct_distance_le_5": 74.57,
+      "median_distance": 3.0
+    },
+    "random_split": {
+      "split_name": "random split",
+      "n_test_images": 13050,
+      "pct_identical_fingerprint_in_train": 41.23,
+      "pct_distance_le_2": 87.21,
+      "pct_distance_le_5": 99.05,
+      "median_distance": 1.0
+    }
+  }
+}

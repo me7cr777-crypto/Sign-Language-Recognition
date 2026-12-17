@@ -1,0 +1,99 @@
+{
+  "dataset_root": "dataset",
+  "training_root_detected": "dataset\\asl_alphabet_train\\asl_alphabet_train",
+  "total_image_files_found_anywhere": 87028,
+  "training_images_readable": 87000,
+  "training_images_corrupted": 0,
+  "corrupted_examples": [],
+  "num_classes": 29,
+  "class_names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "del",
+    "nothing",
+    "space"
+  ],
+  "image_sizes": {
+    "200x200": 87000
+  },
+  "color_modes": {
+    "RGB": 87000
+  },
+  "file_formats": {
+    "JPEG": 87000
+  },
+  "file_extensions": {
+    ".jpg": 87000
+  },
+  "other_image_files_outside_train": {
+    "count": 28,
+    "example_names": [
+      "A_test.jpg",
+      "B_test.jpg",
+      "C_test.jpg",
+      "D_test.jpg",
+      "E_test.jpg"
+    ]
+  },
+  "exact_duplicates_md5": {
+    "groups_with_duplicates": 0,
+    "extra_copies": 0,
+    "groups_spanning_multiple_classes": 0,
+    "example_group": []
+  },
+  "near_duplicates_dhash": {
+    "groups_with_duplicates": 13337,
+    "extra_copies": 27631,
+    "groups_spanning_multiple_classes": 598,
+    "example_group": [
+      "dataset\\asl_alphabet_train\\asl_alphabet_train\\H\\H78.jpg",
+      "dataset\\asl_alphabet_train\\asl_alphabet_train\\H\\H79.jpg",
+      "dataset\\asl_alphabet_train\\asl_alphabet_train\\H\\H80.jpg"
+    ]
+  },
+  "class_imbalance": {
+    "min_images": 3000,
+    "min_class": "A",
+    "max_images": 3000,
+    "max_class": "A",
+    "imbalance_ratio_max_over_min": 1.0,
+    "mean": 3000.0,
+    "std": 0.0
+  },
+  "comparison_with_proposal": {
+    "expected": {
+      "images": 87000,
+      "classes": 29,
+      "size": "200x200"
+    },
+    "actual_images": 87000,
+    "actual_classes": 29,
+    "actual_sizes": {
+      "200x200": 87000
+    }
+  }
+}
