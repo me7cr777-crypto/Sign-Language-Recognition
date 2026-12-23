@@ -1,0 +1,24 @@
+{
+  "precision": "float32",
+  "batch_size": 32,
+  "head_only": {
+    "epoch_seconds": [
+      263.7,
+      257.8
+    ],
+    "steady_epoch_seconds": 257.8,
+    "peak_gpu_memory_gb": 0.41,
+    "trainable_params": 37149
+  },
+  "fine_tune": {
+    "epoch_seconds": [
+      501.0,
+      495.3
+    ],
+    "steady_epoch_seconds": 495.3,
+    "peak_gpu_memory_gb": 0.42,
+    "trainable_params": 3242297
+  },
+  "worst_case_total_hours": 3.7,
+  "note": "Worst case = 4 head epochs + 25 fine-tune epochs; early stopping (patience 6) usually ends sooner."
+}

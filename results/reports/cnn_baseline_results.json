@@ -1,0 +1,142 @@
+{
+  "run_name": "cnn_baseline",
+  "args": {
+    "data_dir": "dataset",
+    "run_name": "cnn_baseline",
+    "size": 128,
+    "batch_size": 64,
+    "epochs": 60,
+    "lr": 0.001,
+    "filters": "32,64,128,256",
+    "dense": 256,
+    "dropout": 0.4,
+    "patience": 10,
+    "no_augment": false,
+    "shift": 0.04,
+    "rotation_deg": 7.0,
+    "zoom": 0.08,
+    "brightness": 0.15,
+    "contrast": 0.2,
+    "mixed_precision": false,
+    "timing_check": false,
+    "cache": "memory",
+    "cache_dir": "/home/mahmoud/.cache/asl_tfdata",
+    "allow_cpu": false
+  },
+  "input": {
+    "size": [
+      128,
+      128
+    ],
+    "channels": 3,
+    "scaling": "pixel / 255.0 -> [0, 1]",
+    "resize": "tf.image.resize bilinear, antialias=True, from the 200x200 RGB JPEG",
+    "augmentation": {
+      "shift": 0.04,
+      "rot_deg": 7.0,
+      "zoom": 0.08,
+      "brightness": 0.15,
+      "contrast": 0.2
+    }
+  },
+  "precision": "float32",
+  "params": 1239037,
+  "epochs_run": 28,
+  "best_epoch": 18,
+  "train_accuracy_at_best_epoch_augmented": 0.9998,
+  "train_seconds": 12937.2,
+  "val": {
+    "accuracy": 0.9993103742599487,
+    "loss": 0.002594470279291272
+  },
+  "test": {
+    "accuracy": 0.996475100517273,
+    "loss": 0.011650913394987583
+  },
+  "test_macro_f1": 0.9965,
+  "per_class_f1": {
+    "A": 0.989,
+    "B": 1.0,
+    "C": 1.0,
+    "D": 1.0,
+    "E": 0.9989,
+    "F": 1.0,
+    "G": 0.9831,
+    "H": 0.9836,
+    "I": 1.0,
+    "J": 1.0,
+    "K": 1.0,
+    "L": 1.0,
+    "M": 0.9888,
+    "N": 0.9989,
+    "O": 1.0,
+    "P": 1.0,
+    "Q": 1.0,
+    "R": 0.9773,
+    "S": 1.0,
+    "T": 1.0,
+    "U": 0.9783,
+    "V": 1.0,
+    "W": 1.0,
+    "X": 1.0,
+    "Y": 1.0,
+    "Z": 1.0,
+    "del": 1.0,
+    "nothing": 1.0,
+    "space": 1.0
+  },
+  "worst_5_classes_f1": [
+    [
+      "R",
+      0.9773
+    ],
+    [
+      "U",
+      0.9783
+    ],
+    [
+      "G",
+      0.9831
+    ],
+    [
+      "H",
+      0.9836
+    ],
+    [
+      "M",
+      0.9888
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": "R",
+      "pred": "U",
+      "count": 20
+    },
+    {
+      "true": "G",
+      "pred": "H",
+      "count": 15
+    },
+    {
+      "true": "M",
+      "pred": "A",
+      "count": 9
+    },
+    {
+      "true": "M",
+      "pred": "N",
+      "count": 1
+    },
+    {
+      "true": "E",
+      "pred": "A",
+      "count": 1
+    }
+  ],
+  "vs_ann_fp32": {
+    "ann_test_accuracy": 0.8392,
+    "cnn_test_accuracy": 0.9965,
+    "delta_points": 15.73
+  }
+}

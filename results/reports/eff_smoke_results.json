@@ -1,0 +1,179 @@
+{
+  "run_name": "eff_smoke",
+  "args": {
+    "data_dir": "dataset",
+    "run_name": "eff_smoke",
+    "size": 160,
+    "batch_size": 32,
+    "head_epochs": 1,
+    "epochs": 1,
+    "lr_head": 0.001,
+    "lr_finetune": 0.0001,
+    "unfreeze_layers": 80,
+    "dropout": 0.3,
+    "patience": 6,
+    "weights": "imagenet",
+    "no_augment": false,
+    "shift": 0.04,
+    "rotation_deg": 7.0,
+    "zoom": 0.08,
+    "brightness": 0.15,
+    "contrast": 0.2,
+    "mixed_precision": false,
+    "timing_check": false,
+    "cache": "memory",
+    "cache_dir": "/home/mahmoud/.cache/asl_tfdata",
+    "allow_cpu": false
+  },
+  "input": {
+    "size": [
+      160,
+      160
+    ],
+    "channels": 3,
+    "scaling": "NONE: raw float32 pixels in [0, 255] (EfficientNetB0 rescales internally)",
+    "resize": "tf.image.resize bilinear, antialias=True, from the 200x200 RGB JPEG",
+    "augmentation": {
+      "shift": 0.04,
+      "rot_deg": 7.0,
+      "zoom": 0.08,
+      "brightness": 0.15,
+      "contrast": 0.2
+    }
+  },
+  "precision": "float32",
+  "params_total": 4086720,
+  "trainable_params": {
+    "phase1_head": 37149,
+    "phase2_finetune": 3242297
+  },
+  "epochs_run": 2,
+  "best_epoch": 2,
+  "best_epoch_phase": "fine-tune",
+  "train_accuracy_at_best_epoch_augmented": 0.9927,
+  "train_seconds": 976.5,
+  "val": {
+    "accuracy": 0.9826819896697998,
+    "loss": 0.07065777480602264
+  },
+  "test": {
+    "accuracy": 0.9726436734199524,
+    "loss": 0.09580574929714203
+  },
+  "test_macro_f1": 0.9724,
+  "per_class_f1": {
+    "A": 1.0,
+    "B": 1.0,
+    "C": 0.9858,
+    "D": 1.0,
+    "E": 0.9944,
+    "F": 1.0,
+    "G": 0.9989,
+    "H": 0.9989,
+    "I": 0.9989,
+    "J": 0.9825,
+    "K": 0.9555,
+    "L": 0.9784,
+    "M": 0.8142,
+    "N": 0.8646,
+    "O": 0.9978,
+    "P": 0.9655,
+    "Q": 0.9698,
+    "R": 0.9526,
+    "S": 0.9398,
+    "T": 0.9922,
+    "U": 0.9483,
+    "V": 0.9605,
+    "W": 0.9619,
+    "X": 0.9765,
+    "Y": 1.0,
+    "Z": 0.9978,
+    "del": 0.9815,
+    "nothing": 1.0,
+    "space": 0.9819
+  },
+  "worst_5_classes_f1": [
+    [
+      "M",
+      0.8142
+    ],
+    [
+      "N",
+      0.8646
+    ],
+    [
+      "S",
+      0.9398
+    ],
+    [
+      "U",
+      0.9483
+    ],
+    [
+      "R",
+      0.9526
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": "M",
+      "pred": "N",
+      "count": 141
+    },
+    {
+      "true": "U",
+      "pred": "R",
+      "count": 35
+    },
+    {
+      "true": "W",
+      "pred": "V",
+      "count": 21
+    },
+    {
+      "true": "L",
+      "pred": "K",
+      "count": 19
+    },
+    {
+      "true": "P",
+      "pred": "Q",
+      "count": 17
+    },
+    {
+      "true": "space",
+      "pred": "del",
+      "count": 16
+    },
+    {
+      "true": "S",
+      "pred": "J",
+      "count": 16
+    },
+    {
+      "true": "P",
+      "pred": "C",
+      "count": 13
+    },
+    {
+      "true": "W",
+      "pred": "K",
+      "count": 12
+    },
+    {
+      "true": "X",
+      "pred": "S",
+      "count": 12
+    }
+  ],
+  "comparison_test_accuracy": {
+    "ann_fp32": {
+      "test_accuracy": 0.8392,
+      "delta_points": 13.35
+    },
+    "cnn_baseline": {
+      "test_accuracy": 0.9965,
+      "delta_points": -2.38
+    }
+  }
+}

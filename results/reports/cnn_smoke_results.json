@@ -1,0 +1,167 @@
+{
+  "run_name": "cnn_smoke",
+  "args": {
+    "data_dir": "dataset",
+    "run_name": "cnn_smoke",
+    "size": 128,
+    "batch_size": 64,
+    "epochs": 1,
+    "lr": 0.001,
+    "filters": "32,64,128,256",
+    "dense": 256,
+    "dropout": 0.4,
+    "patience": 10,
+    "no_augment": false,
+    "shift": 0.04,
+    "rotation_deg": 7.0,
+    "zoom": 0.08,
+    "brightness": 0.15,
+    "contrast": 0.2,
+    "mixed_precision": false,
+    "timing_check": false,
+    "cache": "memory",
+    "cache_dir": "/home/mahmoud/.cache/asl_tfdata",
+    "allow_cpu": false
+  },
+  "input": {
+    "size": [
+      128,
+      128
+    ],
+    "channels": 3,
+    "scaling": "pixel / 255.0 -> [0, 1]",
+    "resize": "tf.image.resize bilinear, antialias=True, from the 200x200 RGB JPEG",
+    "augmentation": {
+      "shift": 0.04,
+      "rot_deg": 7.0,
+      "zoom": 0.08,
+      "brightness": 0.15,
+      "contrast": 0.2
+    }
+  },
+  "precision": "float32",
+  "params": 1239037,
+  "epochs_run": 1,
+  "best_epoch": 1,
+  "train_accuracy_at_best_epoch_augmented": 0.7755,
+  "train_seconds": 473.3,
+  "val": {
+    "accuracy": 0.8397701382637024,
+    "loss": 0.540778636932373
+  },
+  "test": {
+    "accuracy": 0.8119540214538574,
+    "loss": 0.5969544053077698
+  },
+  "test_macro_f1": 0.7925,
+  "per_class_f1": {
+    "A": 0.7323,
+    "B": 0.5413,
+    "C": 0.8833,
+    "D": 0.9016,
+    "E": 0.7726,
+    "F": 0.9761,
+    "G": 0.7371,
+    "H": 0.9488,
+    "I": 0.7064,
+    "J": 0.8987,
+    "K": 0.9054,
+    "L": 1.0,
+    "M": 0.4221,
+    "N": 0.2824,
+    "O": 0.9518,
+    "P": 0.5554,
+    "Q": 0.2625,
+    "R": 0.8488,
+    "S": 0.8048,
+    "T": 0.9051,
+    "U": 0.8624,
+    "V": 0.9073,
+    "W": 0.9853,
+    "X": 0.9121,
+    "Y": 0.924,
+    "Z": 0.661,
+    "del": 0.7553,
+    "nothing": 0.9847,
+    "space": 0.9526
+  },
+  "worst_5_classes_f1": [
+    [
+      "Q",
+      0.2625
+    ],
+    [
+      "N",
+      0.2824
+    ],
+    [
+      "M",
+      0.4221
+    ],
+    [
+      "B",
+      0.5413
+    ],
+    [
+      "P",
+      0.5554
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": "Q",
+      "pred": "Z",
+      "count": 255
+    },
+    {
+      "true": "N",
+      "pred": "M",
+      "count": 208
+    },
+    {
+      "true": "B",
+      "pred": "E",
+      "count": 164
+    },
+    {
+      "true": "M",
+      "pred": "A",
+      "count": 162
+    },
+    {
+      "true": "P",
+      "pred": "del",
+      "count": 142
+    },
+    {
+      "true": "G",
+      "pred": "I",
+      "count": 134
+    },
+    {
+      "true": "N",
+      "pred": "S",
+      "count": 129
+    },
+    {
+      "true": "Q",
+      "pred": "del",
+      "count": 113
+    },
+    {
+      "true": "B",
+      "pred": "I",
+      "count": 94
+    },
+    {
+      "true": "Z",
+      "pred": "A",
+      "count": 82
+    }
+  ],
+  "vs_ann_fp32": {
+    "ann_test_accuracy": 0.8392,
+    "cnn_test_accuracy": 0.812,
+    "delta_points": -2.72
+  }
+}

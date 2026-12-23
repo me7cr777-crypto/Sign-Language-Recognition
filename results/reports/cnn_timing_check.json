@@ -1,0 +1,20 @@
+{
+  "float32": {
+    "epoch_seconds": [
+      417.5,
+      411.5
+    ],
+    "steady_epoch_seconds": 411.5,
+    "peak_gpu_memory_gb": 1.97
+  },
+  "mixed_float16": {
+    "epoch_seconds": [
+      781.2,
+      711.9
+    ],
+    "steady_epoch_seconds": 711.9,
+    "peak_gpu_memory_gb": 1.52
+  },
+  "fp16_speedup_vs_fp32": 0.58,
+  "note": "Use --mixed_precision only if the speedup is clearly > 1.3x; then confirm that test accuracy matches the fp32 run."
+}

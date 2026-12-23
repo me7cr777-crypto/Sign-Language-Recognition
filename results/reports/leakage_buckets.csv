@@ -1,0 +1,11 @@
+run,bucket,n_images,errors,accuracy
+cnn_baseline,0,1216,9,0.9926
+cnn_baseline,1-2,3643,12,0.9967
+cnn_baseline,3-5,4873,0,1.0
+cnn_baseline,6-8,2437,12,0.9951
+cnn_baseline,9+,881,13,0.9852
+effnetb0_baseline,0,1216,17,0.986
+effnetb0_baseline,1-2,3643,48,0.9868
+effnetb0_baseline,3-5,4873,35,0.9928
+effnetb0_baseline,6-8,2437,8,0.9967
+effnetb0_baseline,9+,881,0,1.0

@@ -1,0 +1,226 @@
+{
+  "n_test_images": 13050,
+  "share_of_test_images_by_distance_bucket_pct": {
+    "0": 9.3,
+    "1-2": 27.9,
+    "3-5": 37.3,
+    "6-8": 18.7,
+    "9+": 6.8
+  },
+  "accuracy_by_distance_bucket": [
+    {
+      "run": "cnn_baseline",
+      "bucket": "0",
+      "n_images": 1216,
+      "errors": 9,
+      "accuracy": 0.9926
+    },
+    {
+      "run": "cnn_baseline",
+      "bucket": "1-2",
+      "n_images": 3643,
+      "errors": 12,
+      "accuracy": 0.9967
+    },
+    {
+      "run": "cnn_baseline",
+      "bucket": "3-5",
+      "n_images": 4873,
+      "errors": 0,
+      "accuracy": 1.0
+    },
+    {
+      "run": "cnn_baseline",
+      "bucket": "6-8",
+      "n_images": 2437,
+      "errors": 12,
+      "accuracy": 0.9951
+    },
+    {
+      "run": "cnn_baseline",
+      "bucket": "9+",
+      "n_images": 881,
+      "errors": 13,
+      "accuracy": 0.9852
+    },
+    {
+      "run": "effnetb0_baseline",
+      "bucket": "0",
+      "n_images": 1216,
+      "errors": 17,
+      "accuracy": 0.986
+    },
+    {
+      "run": "effnetb0_baseline",
+      "bucket": "1-2",
+      "n_images": 3643,
+      "errors": 48,
+      "accuracy": 0.9868
+    },
+    {
+      "run": "effnetb0_baseline",
+      "bucket": "3-5",
+      "n_images": 4873,
+      "errors": 35,
+      "accuracy": 0.9928
+    },
+    {
+      "run": "effnetb0_baseline",
+      "bucket": "6-8",
+      "n_images": 2437,
+      "errors": 8,
+      "accuracy": 0.9967
+    },
+    {
+      "run": "effnetb0_baseline",
+      "bucket": "9+",
+      "n_images": 881,
+      "errors": 0,
+      "accuracy": 1.0
+    }
+  ],
+  "top_error_pairs": {
+    "cnn_baseline": [
+      {
+        "label": "R",
+        "pred": "U",
+        "errors": 20,
+        "blocks": 2,
+        "max_in_one_block": 11,
+        "mean_conf": 0.848
+      },
+      {
+        "label": "G",
+        "pred": "H",
+        "errors": 15,
+        "blocks": 1,
+        "max_in_one_block": 15,
+        "mean_conf": 0.942
+      },
+      {
+        "label": "M",
+        "pred": "A",
+        "errors": 9,
+        "blocks": 1,
+        "max_in_one_block": 9,
+        "mean_conf": 0.569
+      },
+      {
+        "label": "E",
+        "pred": "A",
+        "errors": 1,
+        "blocks": 1,
+        "max_in_one_block": 1,
+        "mean_conf": 0.564
+      },
+      {
+        "label": "M",
+        "pred": "N",
+        "errors": 1,
+        "blocks": 1,
+        "max_in_one_block": 1,
+        "mean_conf": 0.932
+      }
+    ],
+    "effnetb0_baseline": [
+      {
+        "label": "M",
+        "pred": "N",
+        "errors": 37,
+        "blocks": 3,
+        "max_in_one_block": 32,
+        "mean_conf": 0.961
+      },
+      {
+        "label": "R",
+        "pred": "U",
+        "errors": 30,
+        "blocks": 2,
+        "max_in_one_block": 20,
+        "mean_conf": 0.857
+      },
+      {
+        "label": "W",
+        "pred": "V",
+        "errors": 12,
+        "blocks": 2,
+        "max_in_one_block": 11,
+        "mean_conf": 0.795
+      },
+      {
+        "label": "S",
+        "pred": "I",
+        "errors": 7,
+        "blocks": 2,
+        "max_in_one_block": 4,
+        "mean_conf": 0.547
+      },
+      {
+        "label": "S",
+        "pred": "P",
+        "errors": 5,
+        "blocks": 2,
+        "max_in_one_block": 4,
+        "mean_conf": 0.66
+      },
+      {
+        "label": "K",
+        "pred": "V",
+        "errors": 4,
+        "blocks": 1,
+        "max_in_one_block": 4,
+        "mean_conf": 0.84
+      },
+      {
+        "label": "B",
+        "pred": "V",
+        "errors": 3,
+        "blocks": 1,
+        "max_in_one_block": 3,
+        "mean_conf": 0.833
+      },
+      {
+        "label": "S",
+        "pred": "V",
+        "errors": 2,
+        "blocks": 1,
+        "max_in_one_block": 2,
+        "mean_conf": 0.548
+      },
+      {
+        "label": "P",
+        "pred": "Q",
+        "errors": 1,
+        "blocks": 1,
+        "max_in_one_block": 1,
+        "mean_conf": 0.523
+      },
+      {
+        "label": "I",
+        "pred": "E",
+        "errors": 1,
+        "blocks": 1,
+        "max_in_one_block": 1,
+        "mean_conf": 0.653
+      }
+    ]
+  },
+  "error_overlap": {
+    "models": [
+      "cnn_baseline",
+      "effnetb0_baseline"
+    ],
+    "only_cnn_baseline": 30,
+    "only_effnetb0_baseline": 92,
+    "both": 16
+  },
+  "pairs_in_montage": [
+    "R->U",
+    "G->H",
+    "M->A",
+    "E->A",
+    "M->N",
+    "W->V",
+    "S->I"
+  ]
+}
