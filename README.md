@@ -49,3 +49,51 @@ The ANN used no augmentation. The CNN and EfficientNet use the same mild in-mode
 - All results are in-distribution (one dataset, one split). No external real-world test set has been recorded yet, so webcam accuracy is unknown.
 - Quick sanity check planned on the hard classes R, U, G, H, M, N, using the app's snapshot keys and `evaluate_external.py` (with `--also_flipped` to check handedness).
 - Open app questions: hand mirroring, framing of the region of interest, and whether `del`/`space` gestures match the dataset.
+
+## 🎥 Try the Project Using Your Webcam
+
+Want to try our Sign Language Recognition system yourself? You can run it locally using your computer's webcam!
+
+### 🚀 Quick Start (Windows)
+
+**Step 1: Download the Project**
+
+Download the repository by clicking the green **Code** button and selecting **Download ZIP**.
+
+**Step 2: Extract the Files**
+
+Extract the downloaded ZIP file and open the project folder.
+
+**Step 3: Open the Webcam Application**
+
+Navigate to the `asl_app` folder.
+
+**Step 4: Run the Application**
+
+Double-click the following file:
+
+`run_webcam.bat`
+
+The application will automatically launch the webcam interface.
+
+**Step 5: Start Recognizing Signs!**
+
+- Show your hand in front of the webcam.
+- Keep your hand inside the green detection box.
+- The system will predict the corresponding ASL sign in real time.
+
+### 🧠 Available Pre-trained Models
+
+The project includes two trained models:
+
+- **CNN:** `cnn_baseline_best.keras`
+- **EfficientNetB0:** `effnetb0_baseline_best.keras`
+
+### ⚙️ Requirements
+
+- Windows operating system.
+- Python installed.
+- Working webcam.
+- Required Python libraries.
+
+**Note:** Keep the `.keras` model files in the expected project directory. Do not move or rename them.
